@@ -1,0 +1,207 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background: linear-gradient(135deg, #e0d8d8, #e4d4cf);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 10px;
+}
+
+
+.card {
+  background: #f2f0f0;
+  width: 100%;
+  max-width: 200px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.03);
+}
+
+
+.info {
+  padding: 20px;
+}
+
+#name {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+#location {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+#bio {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.tags span {
+  display: inline-block;
+  background: #f0f0f0;
+  color: #333;
+  padding: 6px 14px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+.tags span:hover {
+  background: #ff9a9e;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  gap: 15px;
+}
+
+button {
+  flex: 1;
+  padding: 12px 0;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.pass {
+  background: #ff4d4d;
+  color: white;
+}
+
+.pass:hover {
+  background: #ff2a2a;
+}
+
+.like {
+  background: #4CAF50;
+  color: white;
+}
+
+.like:hover {
+  background: #36a738;
+}
+
+
+.message {
+  padding: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  color: #ff9a9e;
+  min-height: 24px;
+}
+
+
+@media (max-width: 480px) {
+  .card {
+    max-width: 95%;
+  }
+
+  .card img {
+    height: 260px;
+  }
+
+  #name {
+    font-size: 20px;
+  }
+
+  #bio, #location {
+    font-size: 13px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px 0;
+  }
+}
+
+
+@media (min-width: 481px) and (max-width: 767px) {
+  .card {
+    max-width: 320px;
+  }
+
+  .card img {
+    height: 280px;
+  }
+
+  #name {
+    font-size: 22px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 11px 0;
+  }
+}
+
+
+@media (min-width: 768px) {
+  .card {
+    max-width: 360px;
+  }
+
+  .card img {
+    height: 320px;
+  }
+
+  #name {
+    font-size: 24px;
+  }
+}
