@@ -4,7 +4,7 @@ let profiles = [
     age: 24,
     location: "Kochi",
     bio: "Love traveling and coffee ☕",
-    image: "https://img.freepik.com/free-vector/smiling-woman-with-glasses_1308-177859.jpg?semt=ais_hybrid&w=740&q=80",
+    image: "https://thumbs.dreamstime.com/b/beautiful-model-brunette-long-curled-hair-luxury-fashion-style-nails-manicure-cosmetics-make-up-dense-curly-pefect-63340149.jpg",
     interests: ["Coffee", "Travel", "Music"]
   },
   {
@@ -12,7 +12,7 @@ let profiles = [
     age: 27,
     location: "Bangalore",
     bio: "Gym & foodie 🍔",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkvAQOug9o8m9Jper7P0vi91p3dp7UT2v3A&s",
+    image: "https://i.pinimg.com/736x/cc/80/9a/cc809a0a8e7fd9d70040d1279333fe68.jpg",
     interests: ["Cosmetics", "Food", "Gym"]
   },
   {
@@ -20,7 +20,7 @@ let profiles = [
     age: 25,
     location: "delhi",
     bio: "sports & foodie 🍔",
-    image: "https://img.freepik.com/free-vector/portrait-boy-with-brown-hair-brown-eyes_1308-146018.jpg",
+    image: "https://i.pinimg.com/originals/26/d0/29/26d0292784b7592edc6321f74bf8fb79.jpg",
     interests: ["Cosmetics", "Food", "Gym"]
   }
 ];
